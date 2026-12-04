@@ -41,6 +41,7 @@ Want to [contribute](contribute.md)? Send me a PR or private mail to [mailbox](m
 * [API and Datasets from Aviation-Edge](https://aviation-edge.com/)
 * [Fly away from cold](https://www.routitude.com/)
 * [Airlabs.co Global Aviation Data API](https://airlabs.co/)
+* [SkyLink API](https://skylinkapi.com/) - ADS-B aircraft positions, flight status, METAR and TAF weather, NOTAMs and airport data in one versioned API.
 * [OpenAIP Worldwide aviation database](http://openaip.net/)
 * [Airwander: search long stopovers](https://airwander.com/)
 * [Standalone app Azuon](https://azuon.com/)
