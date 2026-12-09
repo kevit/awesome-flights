@@ -46,6 +46,7 @@ Want to [contribute](contribute.md)? Send me a PR or private mail to [mailbox](m
 * [Standalone app Azuon](https://azuon.com/)
 * [Multi-flight optimization](https://stays.flights)
 * [Google Flights API by AlphaOSINT](https://alphaosint.com/sources/google-flights-api/) - Google Flights fares, stops and durations as JSON, for scripts and AI agents.
+* [Flight Fare Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/flight-fare-research-mcp) - MCP server for Google Flights itineraries and fare quotes for given routes and dates, powered by OpenAny, The B2A Gateway (https://openany.si).
 
 ## Airports
 * [Airports connections Flightsfrom.com](https://www.flightsfrom.com)
