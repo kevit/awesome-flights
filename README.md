@@ -76,6 +76,7 @@ Want to [contribute](contribute.md)? Send me a PR or private mail to [mailbox](m
 * [Hacktheflight.net](https://hacktheflight.net)
 * [Blamethefare - flight deals from your home airport, checked every day](https://www.blamethefare.com)
 * [Flare error fare candidates](https://flareflights.com/error-fare-flights.html) - Free list of fares at least 55% below their route reference, mostly from European airports, each with its scan time and route reference
+* [DepartGuru - fares below the usual price from Helsinki, Tallinn, Riga, Stockholm, Oslo and Copenhagen](https://departguru.com/en/) - Flight deals show the usual price of the route, the cheapest dates and when the price was last checked. RSS feed for every city
 
 ## Group meetings and corporate travel
 * [Travy.io - Easiest way to plan group trips](https://travy.io)
