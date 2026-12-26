@@ -57,6 +57,7 @@ Want to [contribute](contribute.md)? Send me a PR or private mail to [mailbox](m
 * [Airport destinations](https://mytrack.app/airport/LCA)
 * [Airport charges](https://www.europarl.europa.eu/legislative-train/theme-a-europe-fit-for-the-digital-age/file-airport-charges)
 * [Flyteller](https://flyteller.com/) - Free departure boards and maps for 4,081 airports, with an estimate of when a late flight will leave and the likely reason, and what each UK airport's own website says about liquids in hand luggage.
+* [Where Can I Go?](https://farside.earth/go/) - Every country with a direct flight from your city, sorted by what your passport needs to enter. Works for several people on different passports and cities.
 
 ## Companies on the market
 
