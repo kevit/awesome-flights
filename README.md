@@ -5,13 +5,13 @@ Curated list of flight searches
 * Last information about [Europe destinations](https://reopen.europa.eu/en/)
 * [UNECE monitoring](https://wiki.unece.org/display/CTRBSBC/Observatory+on+Border+Crossings+Status+due+to+COVID-19+Home)
 
-Want to [contribute](contribute.md)? Send me a PR or private mail to [mailbox](mailto:root@kevit.info) 
+Want to [contribute](contributing.md)? Send me a PR or private mail to [mailbox](mailto:root@kevit.info) 
 
 
 ## Contents
 * [General search](#general-search)
 * [Special search](#special-search)
-* [Airports](#airpoirts)
+* [Airports](#airports)
 * [Companies on the market](#companies-on-the-market)
 * [Low-cost airlines](#low-cost-airlines)
 * [Error fares and cheap flights aggregators](#error-fares-and-cheap-flights-aggregators)
@@ -23,7 +23,7 @@ Want to [contribute](contribute.md)? Send me a PR or private mail to [mailbox](m
 * [Services which helps you find a cheap flight](#services-which-helps-you-find-a-cheap-flight)
 * [Stopover](#stopover)
 * [Delays? Here is a help](#delays-here-is-a-help)
-* [Plain watching](#plain-watching)
+* [Plane watching](#plane-watching)
 * [Charts](#Charts)
 * [Virtual Flights](#virtual-flights)
 * [Other services and lists](#other-services-and-lists)
