@@ -35,6 +35,7 @@ Want to [contribute](contribute.md)? Send me a PR or private mail to [mailbox](m
 * [Adioso](http://adioso.com)
 * [Flightlist](https://www.flightlist.io/)
 * [Greatescape](https://greatescape.co)
+* [Phoenixway](https://phoenixway.site) - Compare fares for 800+ airports and 80,000+ routes, see the cheapest month to fly, and embed the price data for free.
 
 ## Special search
 * [Datasets from Openflights](https://openflights.org/data.html)
