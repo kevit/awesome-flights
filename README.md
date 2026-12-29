@@ -175,6 +175,7 @@ Want to [contribute](contribute.md)? Send me a PR or private mail to [mailbox](m
 * [SkyBrary: safety knowledge related to flight operations](https://skybrary.aero/)
 * [If you're wondering how to check if you're flying Boeing](https://www.amiflyingonaboeing.com/)
 * [CabinFitCheck: carry-on and under-seat baggage size & gate-fee checker across 125 airlines](https://cabinfitcheck.com/)
+* [MileArc Flight Miles & EU261 Calculator](https://flightmilecalculator.com/) - Free, no-login WGS-84 Vincenty flight distance, block time, CO2, and EU261/UK261 distance-band calculator across 4,080 scheduled airports, plus a browser-local CSV-to-SVG/PNG flight map maker.
 
 ## License
 
