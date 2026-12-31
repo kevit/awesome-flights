@@ -57,6 +57,7 @@ Want to [contribute](contribute.md)? Send me a PR or private mail to [mailbox](m
 * [Airport destinations](https://mytrack.app/airport/LCA)
 * [Airport charges](https://www.europarl.europa.eu/legislative-train/theme-a-europe-fit-for-the-digital-age/file-airport-charges)
 * [Flyteller](https://flyteller.com/) - Free departure boards and maps for 4,081 airports, with an estimate of when a late flight will leave and the likely reason, and what each UK airport's own website says about liquids in hand luggage.
+* [AirHub Open Data](https://github.com/hmmh180909-netizen/airhub-open-data) - Open JSON dataset (CC BY 4.0) for 30 major airports: 347 airport-to-city ground transfer options (train, bus, taxi, rideshare, van) with day/night fares and first/last times, official free Wi-Fi SSIDs, arrival notes in 4 languages and 377 official source links. Live viewer: https://arrivaltools.com/en/airports/
 
 ## Companies on the market
 
