@@ -38,6 +38,7 @@ Want to [contribute](contribute.md)? Send me a PR or private mail to [mailbox](m
 
 ## Special search
 * [Datasets from Openflights](https://openflights.org/data.html)
+* [Flyprint Sky](https://github.com/billpwchan/flyprint/tree/main/sky) - When a past flight really took off and landed, which aircraft flew it and the way it took, for airline flights since February 2023. Open data, no key.
 * [API and Datasets from Aviation-Edge](https://aviation-edge.com/)
 * [Fly away from cold](https://www.routitude.com/)
 * [Airlabs.co Global Aviation Data API](https://airlabs.co/)
